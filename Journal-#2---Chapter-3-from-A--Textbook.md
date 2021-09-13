@@ -1,6 +1,6 @@
 # Processor Overview
 - Every computer has a chip that is placed in the motherboard called the processor
-   - The processor determines the power of the computer and can also be referred to as the CPU of the system
+  - The processor determines the power of the computer and can also be referred to as the CPU of the system
 ## - The CPU is responsible for calculations, input/output, and executing instructions given to the system
 ## - The two major CPU manufacturers are Intel, AMD but there are a number of other manufacturers as well
 # Processor Basics
