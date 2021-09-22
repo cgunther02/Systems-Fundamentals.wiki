@@ -2,3 +2,4 @@
 ## Course Journal
 * [[Journal #1 - Number Systems]]
 * [[Journal #2 - Chapter 3 from A+ Textbook]]
+* [[Journal #3 - Chapter 6 from A+ Textbook]]
