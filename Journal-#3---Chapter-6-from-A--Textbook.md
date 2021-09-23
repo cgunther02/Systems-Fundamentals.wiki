@@ -82,5 +82,7 @@
       - Amount of work completed in a given amount of time
 
 # Guiding Questions
-Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
-Talk about your experience with using flash memory in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision?
+- Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
+  - I've had instances before where I've been trying to play a game and it performs very poorly even though my computer has the specs to run it. More often than not it was because my old laptop needed all of the memory it could get and all of my Google Chrome tabs were using a ton of memory. I would usually check this by running Task Manager, and 9 times out of 10 that was the problem. Then I just had to close some of my tabs and the performance would return back to normal.
+- Talk about your experience with using flash memory in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision?
+  - While flash memory is more expensive than a hard drive, I highly prefer flash memory. It takes up less space in the case, it doesn't make noise, and it is immensely faster than a hard drive. The only negative I have about flash memory is its price, but as the technology evolves it is becoming more and more feasible to get large amounts of space for reasonable prices.
