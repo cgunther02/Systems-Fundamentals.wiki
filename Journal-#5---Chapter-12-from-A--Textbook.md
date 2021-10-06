@@ -43,12 +43,12 @@
 - The main objective is to return the computer to working order as fast and as money efficiently as possible
 - Need to use all available resources
 - Six Steps
-  - 1. Identify the problem
-  - 2. Establish a theory of probable cause
-  - 3. Test the theory to determine the cause
-  - 4. Establish a plan of action to resolve the problem and implement the solution
-  - 5. Verify full system functionality and if possible implement preventive measures
-  - 6. Document findings, actions, and outcomes
+  1. Identify the problem
+  2. Establish a theory of probable cause
+  3. Test the theory to determine the cause
+  4. Establish a plan of action to resolve the problem and implement the solution
+  5. Verify full system functionality and if possible implement preventive measures
+  6. Document findings, actions, and outcomes
 # Guiding Questions
 - Based on the chapter, what are the three most important components to think about if you were building a computer for yourself? How about if you were building a computer for another family member?
   - Based on the chapter the three most important components to think about if I were making a computer myself would be the CPU, GPU, and either RAM or storage. This is because I have always used my PCs for gaming, and as such, it is important to have a good CPU and GPU so that I can run games at higher settings and still have good performance. Having good RAM is also important for this, but it is also important to consider your storage type and space as you have to store the games somewhere and because it affects load times. If I were building a computer for another family member, I would focus on CPU, RAM, and storage. I think these are the most important components for an average computer, as you want decent processor speed and memory so that the computer can run basic web browsers and spreadsheets and so on.
