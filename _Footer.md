@@ -4,3 +4,4 @@
 * [[Journal #2 - Chapter 3 from A+ Textbook]]
 * [[Journal #3 - Chapter 6 from A+ Textbook]]
 * [[Journal #4 - Chapter 7 from A+ Textbook]]
+* [[Journal #4 - Chapter 12 from A+ Textbook]]
