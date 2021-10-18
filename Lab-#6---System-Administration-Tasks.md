@@ -1,5 +1,5 @@
 # 1. Set the time zone to Eastern Time. Take a screenshot of the settings page.
-- ![](https://i.imgur.com/esvw7Cb.png)
+![](https://i.imgur.com/esvw7Cb.png)
 # 2. Use the file explorer to navigate to c:\Windows\System32. Slide down far enough to see files with a dll extension. Take a screenshot of some of these dynamically linked libraries with their extensions showing.
 ![](https://i.imgur.com/9kPPTdZ.png)
 # 3. Open a command prompt and check the c-drive by running the command chkdsk c: Take a screenshot of the results.
