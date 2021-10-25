@@ -7,5 +7,6 @@
 * [[Journal #5 - Chapter 12 from A+ Textbook]]
 * [[Journal #6 - Chapter 16 from A+ Textbook]]
 * [[Journal #7 - Chapter 15 from A+ Textbook]]
+* [[Journal #8 - Chapter 7 from Architecture Textbook]]
 ## Course Labs
 * [[Lab #6 - System Administration Tasks]]
