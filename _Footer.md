@@ -10,3 +10,4 @@
 * [[Journal #8 - Chapter 7 from Architecture Textbook]]
 ## Course Labs
 * [[Lab #6 - System Administration Tasks]]
+* [[Lab #8a - Exploring Network Tools]]
