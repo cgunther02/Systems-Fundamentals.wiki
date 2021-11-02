@@ -12,5 +12,6 @@
 * [[Lab #6 - System Administration Tasks]]
 * [[Lab #7 - Accessibility Options]]
 * [[Lab #8a - Exploring Network Tools]]
+* [[Lab #8b - TCP-View and whois]]
 ## Course Homework
 * [[Homework #5 - I/O Questions]]
