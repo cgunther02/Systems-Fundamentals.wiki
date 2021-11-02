@@ -8,6 +8,7 @@
 * [[Journal #6 - Chapter 16 from A+ Textbook]]
 * [[Journal #7 - Chapter 15 from A+ Textbook]]
 * [[Journal #8 - Chapter 7 from Architecture Textbook]]
+* [[Journal #9 - Chapter 14 from A+ Textbook]]
 ## Course Labs
 * [[Lab #6 - System Administration Tasks]]
 * [[Lab #7 - Accessibility Options]]
