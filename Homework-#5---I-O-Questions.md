@@ -1,0 +1,13 @@
+# 1. Describe the process by which software recognizes keystrokes.
+- Keystrokes are recognized by "scan codes". Each key has a unique scan code which is a specific number associated with that key. When a key is pressed its scan code is sent to the computer as binary. That binary data is then passed from the keyboard into the computer. The operating system then processes said data and converts it into an ASCII or Unicode character. This character is then passed to the appropriate application.
+- https://www.futurelearn.com/info/courses/computer-systems/0/steps/53503
+# 2. What is a bitmap? How does a bitmap's chromatic resolution affect its size?
+- A bitmap is "an array of binary data representing the values of pixels in an image or display". "Chromatic resolution determines the number of bits required to represent each pixel", therefore, the larger the chromatic resolution the more bits will be needed for each pixel, increasing its size.
+- https://quizlet.com/336235753/is-310-review-questions-flash-cards/
+- https://www.britannica.com/technology/bitmap
+# 3. Why does a video controller have its own processor and memory?
+- Video cards have their own processor/memory as modern-day graphics are becoming better every day. Because of this, it takes a lot of processing power and resources in order to successfully output said graphics. In order to efficiently do this, video cards are made to have their own processors and memory in order to offload said processing power from other components of the computer. 
+- https://quizlet.com/336235753/is-310-review-questions-flash-cards/
+# 4. Describe the process of automated speech recognition. What types of interpretation errors are inherent to this process?
+- Automated Speech recognition is done by converting sound waves into a digital format and then recognizing speech components/patterns (phonemes). In order to recognize said phonemes, the software needs a database on which to base them off of. On top of this said software has to be able to understand all of the different accents, sentence structures, etc. that are unique to each human being. Said software must also be able to recognize where each word ends and where the next begins. Because there are so many tasks that must be performed, and because of how much data must be interpreted by the software, it is prone to interpretation errors.
+- https://quizlet.com/336235753/is-310-review-questions-flash-cards/
