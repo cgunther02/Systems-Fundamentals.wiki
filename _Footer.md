@@ -16,3 +16,4 @@
 * [[Lab #8b - TCP-View and whois]]
 ## Course Homework
 * [[Homework #5 - I/O Questions]]
+* [[Homework #6 - Chap. 15 Commands]]
