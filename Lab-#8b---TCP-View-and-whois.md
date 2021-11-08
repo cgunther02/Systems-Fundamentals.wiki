@@ -1,5 +1,5 @@
 # TCP-View
-- Find the connection which has sent the most bytes and identify the following:
+## Find the connection which has sent the most bytes and identify the following:
 
 ● Process Name
   - chrome.exe
@@ -28,7 +28,7 @@ tools were used to find it)
   - 7,241
 
 # WhoIs
-- Find the following in your Champlain whois query:
+## Find the following in your Champlain whois query:
 
 ● Name of Administrative Contact
   - Chris North
@@ -48,6 +48,6 @@ tools were used to find it)
 ● When the Domain Name expires
   - July 31st 2022
 
-- Run whois google.com. Note whether there is more or less information presented here than in the Champlain whois record.
+## Run whois google.com. Note whether there is more or less information presented here than in the Champlain whois record.
 
 ● There is much more information presented when whois google.com is ran as opposed to whois champlain.edu.
