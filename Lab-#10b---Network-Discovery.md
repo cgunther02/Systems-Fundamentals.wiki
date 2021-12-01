@@ -1,12 +1,12 @@
 # Network Configuration
-Local Ethernet Parameter from ipconfig:
-- Unsure what this is asking for
-IPv4 Address (aka IP Address):
-- 172.16.0.28
-Subnet Mask:
-- 255.255.255.0
-Calculate Your Network Address (aka Subnet ID):
-- 172.16.0.1 - 172.16.0.254
+- Local Ethernet Parameter from ipconfig:
+  - Unsure what this is asking for
+- IPv4 Address (aka IP Address):
+  - 172.16.0.28
+- Subnet Mask:
+  - 255.255.255.0
+- Calculate Your Network Address (aka Subnet ID):
+  - 172.16.0.1 - 172.16.0.254
 
 ### If you were told the "SCOPE" of your scan is all hosts within the subnet: 192.168.1.32/27, what is the "Host Address Range" you are allowed to scan?
 Allowed Network Address Range:
