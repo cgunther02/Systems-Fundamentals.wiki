@@ -19,6 +19,8 @@
 * [[Linux Lab - Changing Your MAC Address]]
 * [[Lab #10a - SysInternals Tools]]
 * [[Lab #10b - Network Discovery]]
+* [[Lab #11 - User Account Policies]]
+* [[Lab #12a - Automatic Updates]]
 ## Course Homework
 * [[Homework #5 - I/O Questions]]
 * [[Homework #6 - Chap. 15 Commands]]
