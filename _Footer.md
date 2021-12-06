@@ -9,7 +9,6 @@
 * [[Journal #7 - Chapter 15 from A+ Textbook]]
 * [[Journal #8 - Chapter 7 from Architecture Textbook]]
 * [[Journal #9 - Chapter 14 from A+ Textbook]]
-* [[Journal #12 - Chapter 18 from A+ Textbook]]
 ## Course Labs
 * [[Lab #6 - System Administration Tasks]]
 * [[Lab #7 - Accessibility Options]]
@@ -21,6 +20,7 @@
 * [[Lab #10b - Network Discovery]]
 * [[Lab #11 - User Account Policies]]
 * [[Lab #12a - Automatic Updates]]
+* [[Lab #12b - Securing An Insecure System]]
 ## Course Homework
 * [[Homework #5 - I/O Questions]]
 * [[Homework #6 - Chap. 15 Commands]]
